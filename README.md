@@ -23,4 +23,11 @@ An end-to-end Python analytics pipeline analyzing **3 stores**, **4 product cate
   4. Customer rating distribution (histogram)
   5. Market share by store (pie chart)
   6. 3D view of sales vs. rating vs. units sold (3D scatter plot with colorbar)
+  1. Clone the repository:
+   ```bash
+   git clone 1. Clone the repository:
+   ```bash
+   git clone (https://github.com/mayankbhalla02-crypto/ecommerce-sales-analytics)
+   cd <mayankbhalla02-crypto/ecommerce-sales-analytics>
+
 
