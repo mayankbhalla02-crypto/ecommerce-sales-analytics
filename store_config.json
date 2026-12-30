@@ -1,0 +1,30 @@
+{
+  "stores": {
+    "Str1": {
+      "Name": "Sardar_Bakery",
+      "Reigon": "North",
+      "Tier": "A"
+    },
+    "Str2": {
+      "Name": "Zudio",
+      "Reigon": "South",
+      "Tier": "B"
+    },
+    "Str3": {
+      "Name": "Goyal_Electronics",
+      "Reigon": "East",
+      "Tier": "B"
+    }
+  },
+  "store_order": [
+    "Str1",
+    "Str2",
+    "Str3"
+  ],
+  "categories": {
+    "CAT_01": "apparel",
+    "CAT_02": "electronics",
+    "CAT_03": "home___kitchen",
+    "CAT_04": "sports"
+  }
+}
